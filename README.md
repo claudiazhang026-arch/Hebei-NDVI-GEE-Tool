@@ -12,7 +12,7 @@ A cloud-based web application built with Google Earth Engine (GEE) to calculate,
 [Hebei County NDVI Calculator](https://my-project-2616-1226.projects.earthengine.app/view/hebei)
 
 ## 📊 Example Result
-![Hebei NDVI Example](https://github.com/claudiazhang026-arch/Hebei-NDVI-GEE-Tool/blob/main/ndvi-example.png)
+<img width="3000" height="1917" alt="image" src="https://github.com/user-attachments/assets/40654380-658c-46dd-8c79-1b17989dec5f" />
 *(上传你的应用截图后，替换此链接即可)*
 
 ## 🛠️ GEE Code Snapshot
